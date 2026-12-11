@@ -8,12 +8,12 @@ const EXPERIENCES = [
     badge:   'Current',
     badgeClass: 'badge-cyan',
     bullets: [
-      'Architected PG orchestration microservice for Card, UPI Intent, Net Banking & Mandate flows using Strategy, Registry, Facade & Template Method patterns — cut new gateway integration time by 85% (3 weeks → 3 days).',
-      'Owned end-to-end HLD/LLD for the orchestration platform; documentation adopted as canonical reference across 2 engineering teams.',
-      'Introduced Redis sliding-window rate limiting on merchant-facing APIs — sustained 50K+ req/min under peak load without SLA breach.',
-      'Optimised Oracle/PostgreSQL queries (index tuning, execution plans) + layered Redis caching — reduced API latency by 40%, maintained 99.95% uptime.',
-      'Delivered OAuth2/JWT-secured multi-partner APIs with token scoping & claim validation — cut partner onboarding time by 60%, eliminated 3 auth vulnerability classes.',
-      'Mentored 3 junior engineers via structured code reviews and design sessions — improved team delivery velocity by ~25%.',
+      'Designed and built the payment gateway orchestration service for Mobiquity One, covering Card, UPI Intent, Net Banking and Mandate flows with PCI DSS compliant audit logging. Its pluggable design (Strategy, Template Method, Facade and Registry patterns) cut new gateway integrations from 3 weeks to 4 days without core changes.',
+      'Architected a generic recurring payments flow for AutoPay mandates that works across all integrated gateways: fixed and variable amount rules, penny drop and non-penny drop registration, pre-debit notifications (PDN), and a gateway-specific Quartz scheduler for fixed and calendar-based debits.',
+      'Built contextual retries for failed mandate debits based on the business failure reason, a key product differentiator.',
+      'Added international payment methods: SEPA Instant and Open Banking (EU), and ACH (US).',
+      'Built an idempotency layer on Redis distributed locks to prevent duplicate charges, plus smart polling that fetches final payment status when gateway webhooks are delayed or lost.',
+      "Wrote the platform's HLD and LLD, adopted as the reference design by other teams. Mentor three junior engineers through code and design reviews.",
     ],
   },
   {
@@ -23,12 +23,20 @@ const EXPERIENCES = [
     badge:   'Promoted ↑',
     badgeClass: 'badge-lilac',
     bullets: [
-      'Built and owned core payment APIs (P2P, B2B, wallet-bank, bill payments) for Mobiquity Pay — 10M+ users, <200ms p95 latency, 99.9% availability.',
-      'Engineered configurable biller onboarding framework — reduced integration turnaround by 50%, enabling 20+ financial institutions to go live in under 2 weeks.',
-      'Implemented Redis caching on hot read paths (biller catalog, fee configs) — reduced DB load by 40%, improved throughput 2× during peak traffic bursts.',
-      'Built PIN-based transaction auth with replay-attack prevention; owned CI/CD improvements enabling zero-downtime deployments, cutting release cycles by 30%.',
-      'Led RCA on 2 high-severity production incidents; implemented systemic fixes reducing MTTR by 45%.',
+      'Built and owned core payment APIs for P2P, B2B, wallet-to-bank and bill payments on Mobiquity Pay, a digital payments platform with 10M+ users.',
+      'Used WSO2 API Manager to publish, secure and throttle payment APIs, with OAuth2-based partner access.',
+      'Made payments resilient to upstream partner failures with circuit breakers and fallbacks.',
+      'Built a Kafka notification pipeline that sends real-time payment status to end customers.',
+      'Led root cause analysis on high-severity incidents, shipping fixes that shortened recovery time, and enabled zero-downtime deployments in CI/CD.',
     ],
+  },
+  {
+    role:    'Engineer Trainee',
+    company: 'Comviva Technologies',
+    period:  'Feb 2023 – Jul 2023',
+    badge:   'Joined',
+    badgeClass: 'badge-lilac',
+    bullets: [],
   },
 ]
 
@@ -83,16 +91,20 @@ export default function Experience() {
                   </div>
                 </div>
 
-                <div className="exp-divider" />
+                {exp.bullets.length > 0 && (
+                  <>
+                    <div className="exp-divider" />
 
-                <ul className="exp-bullets">
-                  {exp.bullets.map((b, j) => (
-                    <li key={j} className="exp-bullet">
-                      <span className="bullet-arr">▸</span>
-                      <span>{b}</span>
-                    </li>
-                  ))}
-                </ul>
+                    <ul className="exp-bullets">
+                      {exp.bullets.map((b, j) => (
+                        <li key={j} className="exp-bullet">
+                          <span className="bullet-arr">▸</span>
+                          <span>{b}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </>
+                )}
               </div>
             </div>
           ))}

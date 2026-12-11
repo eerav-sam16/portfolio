@@ -1,8 +1,8 @@
 const STATS = [
-  { val: '3',      lbl: 'Years Exp.'   },
-  { val: '10M+',   lbl: 'Users Served' },
-  { val: '<200ms', lbl: 'P95 Latency'  },
-  { val: '99.95%', lbl: 'Uptime SLA'   },
+  { val: '3+',     lbl: 'Years Exp.'          },
+  { val: '10M+',   lbl: 'Users Served'        },
+  { val: '4 days', lbl: 'New Gateway Go-Live' },
+  { val: '18 mo',  lbl: 'To Senior'           },
 ]
 
 const SOCIALS = [
@@ -67,10 +67,11 @@ export default function Hero() {
             </p>
 
             <p className="hero-desc">
-              I design and ship payment systems that move real money at scale —
-              10M+ users, &lt;200ms latency, 99.95% uptime. Promoted to Senior in
-              18&nbsp;months by owning platforms end-to-end: architecture sessions,
-              schema design, performance tuning, and 3am production RCAs.
+              I design and ship payment systems that move real money at scale:
+              gateway orchestration, AutoPay mandates and international payment
+              methods for platforms with 10M+ users. Promoted to Senior in
+              18&nbsp;months by owning systems end-to-end, from HLD and LLD to
+              production RCAs.
             </p>
 
             <div className="hero-stats">

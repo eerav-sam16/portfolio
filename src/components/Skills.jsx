@@ -4,32 +4,37 @@ const CATEGORIES = [
   {
     title: 'Backend & Architecture',
     dot:   'var(--lilac)',
-    skills: ['Java 8/11/17/21', 'Spring Boot 3.x', 'Spring Security', 'Spring Data JPA', 'REST APIs', 'gRPC', 'Microservices', 'CQRS'],
+    skills: ['Java 8/17/21', 'Spring Boot 3.x', 'Spring Security', 'Spring Data JPA', 'Quartz', 'REST APIs', 'Microservices', 'CQRS'],
+  },
+  {
+    title: 'Payments Domain',
+    dot:   'var(--cyan)',
+    skills: ['UPI (Intent, QR)', 'Cards', 'Net Banking', 'Wallets', 'SEPA Instant', 'ACH', 'Open Banking', 'AutoPay Mandates', 'Penny Drop Verification', 'Pre-Debit Notifications', 'Contextual Retries'],
   },
   {
     title: 'Distributed Systems',
-    dot:   'var(--cyan)',
-    skills: ['Apache Kafka', 'RabbitMQ', 'Redis Caching', 'Redis Pub/Sub', 'Redis Rate Limiting', 'Event-Driven Architecture'],
+    dot:   'var(--lilac)',
+    skills: ['Apache Kafka', 'RabbitMQ', 'Redis', 'Event-Driven Architecture', 'Idempotency', 'Distributed Locks', 'Circuit Breakers'],
   },
   {
     title: 'Databases',
-    dot:   'var(--lilac)',
+    dot:   'var(--cyan)',
     skills: ['PostgreSQL', 'Oracle SQL', 'Query Optimisation', 'Index Tuning', 'Execution Plans', 'Connection Pooling'],
   },
   {
     title: 'Cloud & DevOps',
-    dot:   'var(--cyan)',
+    dot:   'var(--lilac)',
     skills: ['Docker', 'Kubernetes', 'Jenkins CI/CD', 'AWS EC2', 'AWS S3', 'AWS SQS', 'Zero-Downtime Deploys'],
   },
   {
     title: 'API & Security',
-    dot:   'var(--lilac)',
+    dot:   'var(--cyan)',
     skills: ['OAuth2', 'JWT', 'WSO2', 'KrakenD', 'NGINX', 'Rate Limiting', 'Idempotency', 'SSL/TLS', 'PCI-DSS'],
   },
   {
-    title: 'Observability',
-    dot:   'var(--cyan)',
-    skills: ['Grafana', 'Prometheus', 'Elasticsearch', 'Logstash', 'Kibana', 'Distributed Tracing'],
+    title: 'Observability & Testing',
+    dot:   'var(--lilac)',
+    skills: ['Grafana', 'Prometheus', 'ELK Stack', 'Distributed Tracing', 'JUnit', 'Mockito', 'JMeter'],
   },
 ]
 

@@ -28,17 +28,20 @@ export default function About() {
           {/* Left — bio */}
           <div ref={leftRef} className="reveal">
             <p className="about-text">
-              I&apos;m a <span className="text-lilac">Senior Software Engineer</span> specialising
-              in FinTech and Payments  building systems that handle real money at scale. At
-              Comviva Technologies I own the payment gateway orchestration platform end-to-end:
-              HLD, implementation, query optimisation, and production incident response.
+              I&apos;m a <span className="text-lilac">Senior Software Engineer</span> building
+              backend systems for digital payments: gateway orchestration, recurring payments
+              (AutoPay mandates) and international payment methods. At Comviva I designed and own
+              the payment gateway orchestration platform for Mobiquity One, from HLD and LLD
+              through to production.
             </p>
             <p className="about-text">
-              In <span className="text-lilac">3 years</span> I&apos;ve shipped APIs across Card,
-              UPI, Net Banking, and Wallet flows serving <span className="text-cyan">10M+ users</span>{' '}
-              at &lt;200ms p95 latency and 99.95% uptime — then got promoted to Senior in 18 months.
-              I care deeply about system reliability, clean design patterns, and code that
-              doesn&apos;t page you at 3am.
+              In <span className="text-lilac">3+ years</span> I&apos;ve built payment APIs for a
+              platform with <span className="text-cyan">10M+ users</span>, cut new gateway
+              integrations from 3 weeks to 4 days, and built a generic AutoPay mandate flow that
+              works across every integrated gateway. I was promoted to Senior within 18 months.
+              My day-to-day is Java, Spring Boot, Kafka and Redis, with a focus on idempotency,
+              resilience and code that doesn&apos;t page you at 3am. I also mentor three junior
+              engineers.
             </p>
             <p className="about-text">
               I&apos;m actively looking for <span className="text-lilac">senior backend or
