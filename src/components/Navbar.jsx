@@ -48,7 +48,7 @@ export default function Navbar() {
         </nav>
 
         <a
-          href="/resume.pdf"
+          href="/Eerav_Sameer_Resume.pdf"
           target="_blank"
           rel="noopener noreferrer"
           className="btn btn-outline nav-resume"
@@ -74,7 +74,7 @@ export default function Navbar() {
           </button>
         ))}
         <a
-          href="/resume.pdf"
+          href="/Eerav_Sameer_Resume.pdf"
           target="_blank"
           rel="noopener noreferrer"
           className="btn btn-outline"
